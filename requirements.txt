@@ -18,7 +18,7 @@ matplotlib==3.9.2         # Heatmap and gradient visualization
 python-dotenv==1.0.1      # Load environment variables from .env file
 
 # --- Performance Optimization (optional but recommended) ---
-numba==0.60.0             # Just-In-Time compiler for numerical speedups
+numba==0.63.1             # Just-In-Time compiler for numerical speedups
 
 # --- System and Utility Tools ---
 psutil==6.1.0             # System monitoring (CPU/RAM usage for performance tests)
